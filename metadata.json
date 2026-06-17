@@ -1,0 +1,8 @@
+{
+  "name": "Da Copa Leaderboard",
+  "description": "Dynamic Leaderboard and Live Match Tracker for World Cup 2026 sweepstakes, featuring integration with app.dacopa.com APIs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
